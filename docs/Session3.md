@@ -87,9 +87,9 @@ Restart-Computer
 
 ### Vérification de l’installation d’Active Directory
 
-Rester la configuration d’Active Directory avec la commande DCDIAG.exe
+Vérifier l'état de santé d’Active Directory avec la commande **dcdiag.exe** (certaines erreurs sont attendues comme la réplication DFRS en l'absence d'un deuxième contrôleur de domaine)
 
-Tester la résolution de nom directe et inverse du nom FQDN de votre DC :
+Tester la résolution de nom directe et inverse du nom **FQDN** de votre DC : (FQDN signifie Fully Qualified Domain Name)
 
 **Réponse :**
 
